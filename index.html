@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -82,14 +83,47 @@ td.k{font-weight:800}th{text-align:right}th:first-child,td:first-child{text-alig
 @media print{nav.bottom,header.top,.btn,#picker,#modal{display:none!important}main{overflow:visible}html,body{overflow:visible!important;height:auto!important}body.printing #app{display:none!important}body.printing #printArea{display:block!important;font:11px/1.35 Arial,sans-serif;color:#000}
 #printArea .ph{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:10px;font-size:14px}#printArea .ph span{font-size:11px;color:#444}
 #printArea h2{font-size:13px;margin:14px 0 6px;page-break-after:avoid}#printArea table{width:100%;border-collapse:collapse;page-break-inside:auto}#printArea tr{page-break-inside:avoid}#printArea th,#printArea td{border-bottom:1px solid #ccc;padding:3px 5px;text-align:left;vertical-align:top}#printArea th{background:#eee;font-weight:700}#printArea .n{text-align:right;white-space:nowrap}#printArea tfoot td{font-weight:700;border-top:2px solid #000}#printArea .vazio{color:#666;font-style:italic}}
+/* ---- v2.14: análise e tela larga ---- */
+:root{color-scheme:light}button:focus-visible,[data-go]:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.row .l .quebra{white-space:normal}.sub2{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:3px}
+.cardh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}.cardh b{font-size:15px;font-weight:800}.cardh span{font-size:12px;color:var(--muted);text-align:right}
+.row.tot{border-top:2px solid var(--ink)}.row.tot b,.row.tot .r{font-size:17px;font-weight:800}
+.perbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.perbar .segs{margin:0;flex:0 0 auto}.perbar .segs button{padding:8px 14px}
+.pernav{display:flex;align-items:center;gap:4px;flex:1 1 170px;justify-content:space-between;background:var(--paper);border-radius:10px;max-width:280px}.pernav b{font-size:15px;white-space:nowrap}.pernav button{width:44px;height:42px;border:0;background:none;font:inherit;font-size:22px;color:var(--brand);cursor:pointer}.pernav button:disabled{opacity:.25}
+.hero{background:var(--brand);color:var(--on-brand);border-radius:16px;padding:20px 18px;margin-bottom:12px;display:grid;gap:18px}
+.hero .hl>span{font-size:14px;font-weight:600}.heroN{font-size:64px;font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:4px 0}.heroN small{font-size:26px;margin-left:4px;letter-spacing:0}.heroN em{font-style:normal;font-size:36px;letter-spacing:-.02em}.hero p{font-size:14px;opacity:.9}
+.hero dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;align-content:center}.hero dt{font-size:12px;opacity:.85}.hero dd{font-size:16px;font-weight:700;margin-top:2px}
+.avisos{list-style:none;background:var(--warn-bg);color:#7A3E0C;border-radius:12px;padding:10px 14px;margin-bottom:12px;font-size:13px;font-weight:600;line-height:1.4}.avisos li+li{margin-top:6px}
+.atalhos{margin-bottom:12px}
+.graf{position:relative;display:flex;gap:2px;height:190px;margin-top:8px}.graf button{flex:1;min-width:0;border:0;background:none;font:inherit;color:var(--ink);padding:0;display:flex;flex-direction:column;cursor:pointer;border-radius:8px}.graf button:hover,.graf button.on{background:var(--info-bg)}
+.graf .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-top:22px;min-height:0;position:relative}.graf em{font-style:normal;font-size:11px;font-weight:700;line-height:16px}.graf em.sf{font-size:10px;font-weight:600;color:var(--muted);text-align:center;line-height:1.1;padding-bottom:4px}
+.graf .col u{display:block;width:62%;max-width:30px;background:var(--brand);border-radius:4px 4px 0 0;flex:none}.graf small{height:22px;line-height:22px;font-size:10.5px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}.graf button.on small{color:var(--ink);font-weight:700}
+.graf u.prev,.leg u.prev{background:repeating-linear-gradient(135deg,var(--brand) 0 2px,transparent 2px 6px);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.graf .media{position:absolute;left:0;right:0;border-top:1.5px dashed var(--muted);pointer-events:none;z-index:1}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12px;color:var(--muted)}.leg span{display:flex;align-items:center;gap:6px}.leg u{width:12px;height:12px;border-radius:3px;background:var(--brand);display:block}.leg u.lin{height:0;border-radius:0;background:none;border-top:1.5px dashed var(--muted);width:18px}
+.lojarow{cursor:pointer}.barra{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}.barra i{display:block;height:100%;background:var(--brand);border-radius:3px}
+.tabw{overflow-x:auto}table.rel{min-width:760px}table.rel td{white-space:nowrap}table.rel tr.mes td{background:var(--info-bg);font-weight:800}table.rel tr:not(.mes) td:first-child{padding-left:14px;font-weight:500}
+details summary{cursor:pointer;font-size:14px;font-weight:700;padding:4px 0}
+nav.bottom button i{background:none!important;width:22px;height:22px;border-radius:0}nav.bottom button i svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:600px){.hero{grid-template-columns:1fr 1fr;padding:24px}.heroN{font-size:80px}}
+@media(min-width:900px){
+#app{max-width:none}.screen.on:has(>nav.bottom){display:grid;grid-template:"h h" auto "n m" minmax(0,1fr) "n f" auto/196px minmax(0,1fr)}
+.screen>header.top{grid-area:h}.screen>main{grid-area:m;padding:24px 28px 40px}.screen>main>*{max-width:1180px;margin-left:auto;margin-right:auto}.screen>.foot{grid-area:f}
+.screen>nav.bottom{grid-area:n;flex-direction:column;border-top:0;border-right:1px solid var(--line);padding:16px 10px;gap:4px}.screen>nav.bottom button{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;font-size:14px;padding:11px 12px;border-radius:10px}.screen>nav.bottom button.on{background:var(--info-bg)}
+header.top select{max-width:240px}.dash{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}.atalhos{grid-template-columns:repeat(4,1fr)}.graf{height:250px}.graf em{font-size:13px}.graf small{font-size:12px}
+#s-compra>main>*,#s-perda>main>*,#s-emprestimo>main>*,#s-fechar>main>*{max-width:640px}#s-folha .foot>div{max-width:640px;margin:0 auto}#folha{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;align-items:start}.cnt{margin:0}
+.toast{bottom:28px}#picker{align-items:center}#picker .sheet{border-radius:18px;height:80%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.itemNF{flex-wrap:wrap}.itemNF>select.f{flex:1 1 0;min-width:0;padding:10px;font-size:14px}.itemNF>input.f{width:118px;padding:10px}.fne{flex:1 0 100%;background:var(--warn-bg);border-radius:10px;padding:2px 12px 12px}.fne[hidden]{display:none}select.f.falta,input.f.falta,textarea.f.falta{border-color:var(--bad)}
+[style*="display:flex"]>.btn+.btn{margin-top:0}@media(max-width:599px){.graf button:nth-last-of-type(n+9){display:none}}
 </style>
 </head>
 <body>
 <div id="app">
 <section class="screen on" id="s-loading"><div class="login"><div class="mark">E</div><h1>Estoque e CMV</h1><p>Carregando…</p></div></section>
-<section class="screen" id="s-login"><div class="login"><div class="mark" id="loginMark">E</div><h1>Estoque e CMV</h1><p>Entre com o e-mail e a senha cadastrados pela sua empresa.</p><label class="f">E-mail</label><input class="f" id="lEmail" type="email" autocomplete="username" placeholder="voce@empresa.com"><label class="f">Senha</label><input class="f" id="lSenha" type="password" autocomplete="current-password"><div class="err" id="lErr"></div><button class="btn" id="lBtn" onclick="entrar()">Entrar</button><a href="#" onclick="esqueci();return false">Esqueci a senha</a><div class="hint" style="margin-top:18px;opacity:.7">versão 2.13</div></div></section>
+<section class="screen" id="s-login"><div class="login"><div class="mark" id="loginMark">E</div><h1>Estoque e CMV</h1><p>Entre com o e-mail e a senha cadastrados pela sua empresa.</p><label class="f">E-mail</label><input class="f" id="lEmail" type="email" autocomplete="username" placeholder="voce@empresa.com"><label class="f">Senha</label><input class="f" id="lSenha" type="password" autocomplete="current-password"><div class="err" id="lErr"></div><button class="btn" id="lBtn" onclick="entrar()">Entrar</button><a href="#" onclick="esqueci();return false">Esqueci a senha</a><div class="hint" style="margin-top:18px;opacity:.7">versão 2.14</div></div></section>
 <section class="screen" id="s-semficha"><div class="login"><div class="mark">!</div><h1>Sem acesso</h1><p id="semFichaTxt"></p><button class="btn" onclick="sair()">Sair</button></div></section>
-<section class="screen" id="s-admin"><header class="top"><div class="logo" style="background:#fff;color:#222">◆</div><div class="who"><b>Administração</b><span id="admSub">Empresas · v2.13</span></div><button class="icon" onclick="sair()" title="Sair">⎋</button></header><main id="admMain"></main><nav class="bottom" id="navAdm"></nav></section>
+<section class="screen" id="s-admin"><header class="top"><div class="logo" style="background:#fff;color:#222">◆</div><div class="who"><b>Administração</b><span id="admSub">Empresas · v2.14</span></div><button class="icon" onclick="sair()" title="Sair">⎋</button></header><main id="admMain"></main><nav class="bottom" id="navAdm"></nav></section>
 <section class="screen" id="s-empresa"><header class="top"><button class="back" onclick="go('s-admin')">‹</button><div class="who"><b id="empTit">Empresa</b><span id="empSub"></span></div></header><main id="empMain"></main><nav class="bottom"></nav></section>
 <section class="screen" id="s-teste"><header class="top"><button class="back" onclick="go('s-admin')">‹</button><div class="who"><b>Teste de permissões</b><span>contra o banco real</span></div></header><main id="testeMain"></main><nav class="bottom"></nav></section>
 <section class="screen" id="s-inicio"><header class="top"><div class="logo hdrLogo">E</div><div class="who"><b id="hdrName"></b><span id="hdrRole"></span></div><select class="lojaSel"></select><button class="icon" onclick="sair()" title="Sair">⎋</button></header><main id="inicioMain"></main><nav class="bottom ops"></nav></section>
@@ -111,7 +145,7 @@ td.k{font-weight:800}th{text-align:right}th:first-child,td:first-child{text-alig
   <div class="hint" id="eOrigTxt"></div><label class="f">Loja destino</label><select class="f" id="eDest"></select><div class="hint" id="eDestTxt"></div>
   <label class="f">Produto</label><button class="pick" id="eProd"><span>Escolher produto</span><i>›</i></button>
   <div class="grid2"><div><label class="f" id="eQtdLbl">Quantidade</label><input class="f num" id="eQtd" inputmode="decimal" placeholder="0"></div><div><label class="f">Data de saída</label><input class="f" type="date" id="eData"></div></div>
-  <label class="f">Motivo</label><select class="f" id="eMotivo"></select><label class="f">Observação</label><input class="f" id="eObs" placeholder="opcional">
+  <label class="f">Motivo</label><select class="f" id="eMotivo"></select><label class="f">Observação</label><input class="f" id="eObs" placeholder="obrigatória: explique o empréstimo">
   <div id="eNaoVoltaWrap"><label class="opt" style="margin-top:12px"><input type="checkbox" id="eNaoVolta"><div><b>Não vai retornar</b><div class="hint" style="margin:0">Evento, teste ou cortesia. O gestor confirma a baixa, com a data de saída.</div></div></label></div>
   <div class="total"><span>Valor congelado <span class="hint" style="display:inline" id="eCusto"></span></span><b id="eVal">R$ 0,00</b></div><div class="hint" id="eEfeito"></div><div class="err" id="eErr"></div>
   <button class="btn" style="margin-top:18px" id="btnEmp">Enviar empréstimo</button></main><nav class="bottom ops"></nav></section>
@@ -119,7 +153,7 @@ td.k{font-weight:800}th{text-align:right}th:first-child,td:first-child{text-alig
 <section class="screen" id="s-perda"><header class="top"><button class="back" onclick="OPS.go('s-perdas')">‹</button><div class="who"><b id="pTit">Nova perda</b><span class="lojaTxt"></span></div></header><main>
   <label class="f">Produto</label><button class="pick" id="pProd"><span>Escolher produto</span><i>›</i></button>
   <div class="grid2"><div><label class="f" id="pQtdLbl">Quantidade</label><input class="f num" id="pQtd" inputmode="decimal" placeholder="0"></div><div><label class="f">Data</label><input class="f" type="date" id="pData"></div></div>
-  <label class="f">Motivo</label><select class="f" id="pMotivo"></select><label class="f">Observação</label><textarea class="f" id="pObs" rows="2" placeholder="opcional"></textarea>
+  <label class="f">Motivo</label><select class="f" id="pMotivo"></select><label class="f">Observação</label><textarea class="f" id="pObs" rows="2" placeholder="obrigatória: explique o que aconteceu"></textarea>
   <div class="total"><span>Valor da perda <span class="hint" style="display:inline" id="pCusto"></span></span><b id="pVal">R$ 0,00</b></div><div class="hint">O custo fica congelado neste lançamento. Para excluir depois, o gestor precisa aprovar.</div><div class="err" id="pErr"></div>
   <button class="btn" style="margin-top:18px" id="btnPerda">Lançar perda</button><button class="btn ghost" id="btnPerdaOutra">Lançar e adicionar outra</button></main><nav class="bottom ops"></nav></section>
 <section class="screen" id="s-rel"><header class="top"><div class="logo hdrLogo">E</div><div class="who"><b>Relatórios</b><span class="lojaTxt"></span></div><select class="lojaSel"></select><button class="icon" onclick="sair()" title="Sair">⎋</button></header><main id="relMain"></main><nav class="bottom ops"></nav></section>
@@ -177,18 +211,18 @@ window.GUIAS = (function () {
 <div class="box"><h2><span class="n">2</span>Compras — a cada nota recebida</h2>
 <ol><li><span class="k">Compras</span> → <b>+ Nova compra</b>.</li>
 <li>Fornecedor (escolha da lista ou digite um novo), <b>data de recebimento</b> (não a da emissão), nº da NF e valor total.</li>
-<li><b>+ adicionar categoria</b>: divida o valor da nota por categoria (ex.: AÇAÍ, EMBALAGEM, LIMPEZA). A soma tem que bater com o total.</li>
+<li><b>+ adicionar categoria</b>: divida o valor da nota por categoria (ex.: AÇAÍ, EMBALAGEM, LIMPEZA). A soma tem que bater com o total. Veio na nota e não chegou? Use <b>FATURADO NÃO ENTREGUE</b> e o motivo: fica fora do CMV.</li>
 <li><b>Lançar compra</b>.</li></ol>
 <p class="hint">Errou? Abra a compra → <b>Pedir edição</b> ou <b>Pedir exclusão</b>; o gestor aprova. Data em semana já fechada vai para aprovação do gestor automaticamente.</p></div>
 
 <div class="box"><h2><span class="n">3</span>Empréstimos entre lojas</h2>
-<p><b>Quem envia lança.</b> <span class="k">Emprést.</span> → <b>+ Novo empréstimo</b> → loja destino, produto, quantidade, data de saída, motivo → <b>Enviar</b>.</p>
+<p><b>Quem envia lança.</b> <span class="k">Emprést.</span> → <b>+ Novo empréstimo</b> → loja destino, produto, quantidade, data de saída, motivo e observação (obrigatórios) → <b>Enviar</b>.</p>
 <p><b>Quem recebe confirma.</b> Aparece no Início: <b>Confirmar recebimento</b> (ou <b>Contestar</b> se a quantidade veio diferente).</p>
 <p><b>Devolução:</b> quem recebeu toca em <b>Registrar devolução</b>; quem enviou confirma com <b>Confirmar devolução recebida</b>.</p>
 <p class="hint">O valor sai do seu CMV e entra no da outra loja (ou volta, na devolução). Evento/teste/cortesia: marque <b>Não vai retornar</b>.</p></div>
 
 <div class="box"><h2><span class="n">4</span>Perdas</h2>
-<ol><li><span class="k">Perdas</span> → <b>+ Nova perda</b> → produto, quantidade, data, motivo, observação.</li>
+<ol><li><span class="k">Perdas</span> → <b>+ Nova perda</b> → produto, quantidade, data, motivo e observação (obrigatórios).</li>
 <li><b>Lançar perda</b> (ou <b>Lançar e adicionar outra</b>).</li></ol>
 <p class="hint">Perda não muda o CMV (a contagem já captura a falta) — serve para explicar <i>por que</i> o CMV subiu. Excluir uma perda pede aprovação do gestor.</p></div>
 
@@ -221,7 +255,7 @@ window.GUIAS = (function () {
 <ul><li><span class="k">Relatórios</span>: CMV por semana e por mês, por loja ou <b>Todas</b> (consolidado), compras CMV × fora, empréstimos, perdas, faturamento.</li><li><span class="k">Gestão</span> → <b>Insights</b>: leitura automática da loja (média, melhor/pior semana, perdas, empréstimos).</li><li><span class="k">Gestão</span> → <b>Exportar</b>: marque Contagem / Compras / Empréstimos / Perdas / Todas → <b>Excel</b> (uma aba por item) ou <b>PDF</b> (relatório para imprimir/enviar).</li></ul></div>
 
 <div class="box w full"><h2><span class="n">!</span>Pontos de atenção</h2>
-<div class="cols" style="gap:2px 14px"><ul><li>Semana com <b>faturamento pendente</b>: o app mostra o CMV da última semana completa até você lançar.</li><li>Compra com data em semana já fechada chega como <b>Compra retroativa</b>: aprovar muda o CMV daquela semana.</li><li>Reabrir contagem só quando necessário: reabre a semana e o CMV muda ao fechar de novo.</li></ul>
+<div class="cols" style="gap:2px 14px"><ul><li>O app abre sempre no <b>mês atual</b>. Sem contagem final, a semana entra como <b>prévia</b>; sem faturamento, aparece em R$ e fica fora do %.</li><li>Compra com data em semana já fechada chega como <b>Compra retroativa</b>: aprovar muda o CMV daquela semana.</li><li>Reabrir contagem só quando necessário: reabre a semana e o CMV muda ao fechar de novo.</li></ul>
 <ul><li>Custo errado no cadastro afeta contagens futuras — corrija cedo.</li><li>Mensal: <b>fechar o mês</b> = todas as contagens do último dia fechadas + faturamentos lançados. Depois, peça ao admin o <b>backup</b>.</li><li>Tudo fica na auditoria (quem, quando, valor anterior/novo).</li></ul></div></div>
 </div>
 `;
@@ -240,7 +274,7 @@ window.GUIAS = (function () {
   return { html, imprimir };
 })();
 </script>
-<script src="ops.js?v=2.13"></script>
+<script src="ops.js?v=2.14"></script>
 <script type="module">
 import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged, sendPasswordResetEmail, createUserWithEmailAndPassword, setPersistence, browserLocalPersistence } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
@@ -311,7 +345,7 @@ async function carregarEmpresa(id) {
 }
 async function contagens(id) { const out = {}; for (const c of ['lojas', 'produtos', 'usuarios']) { out[c] = c === 'usuarios' ? (await getDocs(query(collection(db, 'usuarios'), where('empresaId', '==', id)))).size : (await getDocs(collection(db, 'empresas', id, c))).size; } return out; }
 
-function renderNavAdm(cur) { document.querySelectorAll('#s-admin nav.bottom, #s-empresa nav.bottom, #s-teste nav.bottom').forEach(nv => { nv.innerHTML = [['s-admin', 'Empresas'], ['s-teste', 'Teste']].map(([id, l]) => `<button class="${id === cur ? 'on' : ''}" data-go="${id}"><i></i>${l}</button>`).join(''); nv.querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.go)); }); }
+function renderNavAdm(cur) { document.querySelectorAll('#s-admin nav.bottom, #s-empresa nav.bottom, #s-teste nav.bottom').forEach(nv => { nv.innerHTML = [['s-admin', 'Empresas'], ['s-teste', 'Teste']].map(([id, l]) => `<button class="${id === cur ? 'on' : ''}" data-go="${id}">${l}</button>`).join(''); nv.querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.go)); }); }
 
 async function renderAdmin() {
   renderNavAdm('s-admin'); const m = $('admMain'); m.innerHTML = '<p class="sub"><span class="spin"></span> carregando…</p>';
@@ -377,6 +411,7 @@ async function renderEmpresa() {
   }
   if (empTab === 'base') {
     body.innerHTML = `<div class="card"><b style="font-size:14px">Importar planilha padrão</b><div class="hint" style="margin:6px 0 10px">Abas: Lojas, Categorias_compra, Categorias_produto, Produtos (Nome · Un/medida · Custo · Categoria · uma coluna SIM/NÃO por loja própria), Fornecedores, Motivos_perda, Motivos_emprestimo, Estoque_inicial. A aba Usuarios é ignorada: crie os usuários na aba Usuários.</div><div class="logo-drop" id="dropXls"><span style="color:var(--brand);font-weight:700">Escolher planilha (.xlsx)</span></div><input type="file" id="xlsFile" accept=".xlsx" style="display:none"><div id="impDiff" style="margin-top:14px"></div></div>
+    <div class="card"><b style="font-size:14px">Começar a valer</b><div class="hint" style="margin:6px 0 10px">Limpa os lançamentos antigos ou de teste e define o estoque inicial de cada loja. Lojas, produtos, custos, fornecedores, motivos e usuários ficam como estão. Antes de apagar, o app baixa um backup.</div><button class="btn sm" id="btnInicio">Escolher a data de cada loja</button><div id="inicioOut"></div></div>
     <div class="card"><b style="font-size:14px">Recomeçar do zero</b><div class="hint" style="margin:6px 0 10px">Apaga lojas, cadastros, contagens e todos os lançamentos desta empresa. Os usuários ficam, mas perdem o vínculo com as lojas (ajuste em Usuários depois de reimportar).</div><button class="btn sm danger" id="btnApagarBase">Apagar toda a base de ${esc(EMPRESA.nome)}</button></div>
     <div class="card"><b style="font-size:14px">Motivos fixos do sistema</b><div class="hint" style="margin:6px 0 10px">EMPRÉSTIMO, DEVOLUÇÃO e os motivos de baixa por evento/cortesia. Use se eles sumiram (por exemplo, depois de apagar a base).</div><button class="btn sm ghost" id="btnMotivosFixos">Restaurar motivos fixos</button><div id="motivosFixosOut"></div></div>
     <div class="card"><b style="font-size:14px">Backup completo</b><div class="hint" style="margin:6px 0 10px">Baixa um arquivo com tudo desta empresa (cadastros, contagens, compras, perdas, empréstimos, faturamento, solicitações, contas, auditoria e usuários). Guarde fora do Firebase, por exemplo no Drive. Recomendado: 1x por mês, após fechar o mês.</div><button class="btn sm" id="btnBackup">Baixar backup (JSON)</button> <button class="btn sm ghost" id="btnBackupXls">Baixar backup (Excel)</button><div id="backupOut"></div></div>
@@ -387,6 +422,25 @@ async function renderEmpresa() {
     const hoje = new Date().toISOString().slice(0, 10); const slug = EMPRESA.nome.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     $('btnBackup').onclick = async () => { const o = $('backupOut'); o.innerHTML = '<p class="sub"><span class="spin"></span> lendo tudo…</p>'; try { const b = await backup(); baixar(`backup_${slug}_${hoje}.json`, new Blob([JSON.stringify(b, null, 1)], { type: 'application/json' })); o.innerHTML = `<div class="okbox">Backup gerado: ${b.produtos.length} produtos, ${b.contagens.length} contagens, ${b.compras.length} compras, ${b.perdas.length} perdas, ${b.emprestimos.length} empréstimos, ${b.faturamento.length} faturamentos, ${b.auditoria.length} registros de auditoria.</div>`; } catch (e) { o.innerHTML = `<div class="badbox">${esc(mensagemErro(e))}</div>`; } };
     $('btnBackupXls').onclick = async () => { const o = $('backupOut'); if (!window.XLSX) return o.innerHTML = '<div class="badbox">Biblioteca de Excel não carregou.</div>'; o.innerHTML = '<p class="sub"><span class="spin"></span> lendo tudo…</p>'; try { const b = await backup(); const wb = XLSX.utils.book_new(); const flat = r => { const f = {}; Object.entries(r).forEach(([k, v]) => f[k] = v && typeof v === 'object' ? JSON.stringify(v) : v); return f; }; for (const k of ['lojas', 'categoriasCompra', 'categoriasProduto', 'produtos', 'custos', 'fornecedores', 'motivos', 'contagens', 'compras', 'perdas', 'emprestimos', 'faturamento', 'solicitacoes', 'contasEmpresa', 'usuarios', 'auditoria']) XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(b[k].length ? b[k].map(flat) : [{ vazio: '' }]), k.slice(0, 31)); XLSX.writeFile(wb, `backup_${slug}_${hoje}.xlsx`); o.innerHTML = '<div class="okbox">Backup em Excel gerado (uma aba por tabela; campos compostos aparecem como texto JSON).</div>'; } catch (e) { o.innerHTML = `<div class="badbox">${esc(mensagemErro(e))}</div>`; } };
+    $('btnInicio').onclick = async () => {
+      const o = $('inicioOut'); o.innerHTML = '<p class="sub"><span class="spin"></span> lendo a base…</p>';
+      try {
+        const b = await backup(), hj = OPS.hojeISO(), dm = d => d.split('-').reverse().join('/'); const ps = b.lojas.filter(l => l.tipo === 'PRÓPRIA').sort((x, y) => x.nome.localeCompare(y.nome)); if (!ps.length) throw new Error('Esta empresa não tem loja própria cadastrada.');
+        const antes = new Date(new Date(hj + 'T00:00:00Z').getTime() - 45 * 864e5).toISOString().slice(0, 10), prov = OPS.calendarioEntre(antes, new Date(new Date(hj + 'T00:00:00Z').getTime() + 45 * 864e5).toISOString().slice(0, 10)).filter(d => d <= hj).pop();
+        const opcoes = l => { const fs = b.contagens.filter(c => c.lojaId === l && c.status === 'fechada').map(c => ({ d: c.data, p: c.provisoria })).sort((x, y) => y.d.localeCompare(x.d)); return (fs.some(f => f.d === prov) ? [] : [{ v: 'p|' + prov, t: `Provisório em ${dm(prov)}: repete a última contagem` }]).concat(fs.slice(0, 12).map(f => ({ v: 'c|' + f.d, t: `Contagem fechada de ${dm(f.d)}${f.p ? ' (provisória)' : ''}` }))); };
+        o.innerHTML = `${ps.map(l => `<label class="f">Estoque inicial de ${esc(l.nome)}</label><select class="f" data-ini="${l.id}">${opcoes(l.id).map(x => `<option value="${x.v}">${esc(x.t)}</option>`).join('')}</select>`).join('')}<div class="hint">Para começar oficialmente, escolha uma contagem fechada de verdade. O provisório serve só para o período de teste.</div><div id="iniPrev" style="margin-top:12px"></div><button class="btn danger" id="btnIniOk" style="margin-top:12px">Baixar backup e limpar</button>`;
+        const sels = [...o.querySelectorAll('[data-ini]')], escolha = () => Object.fromEntries(sels.map(s => { const [k, d] = s.value.split('|'); return [s.dataset.ini, { data: d, copia: k === 'p' }]; })); const NOMES = { contagens: 'contagens', compras: 'compras', perdas: 'perdas', emprestimos: 'empréstimos', faturamento: 'faturamentos', contasEmpresa: 'contas da empresa', solicitacoes: 'solicitações' };
+        const previa = () => { const p = OPS.planoInicio(b, escolha()), datas = new Set(sels.map(s => s.value.split('|')[1])); $('iniPrev').innerHTML = `${datas.size > 1 ? '<div class="warnbox">As lojas vão começar em datas diferentes. Funciona, mas o total de "Todas" só fica comparável depois da data mais recente.</div>' : ''}<table><tr><th>Registros</th><th>Apagar</th><th>Ficam</th></tr>${Object.entries(p.n).map(([k, x]) => `<tr><td>${NOMES[k]}</td><td class="k">${x.sai}</td><td>${x.fica}</td></tr>`).join('')}</table><div class="hint">Ficam: a contagem inicial escolhida e tudo com data posterior a ela.</div>`; };
+        sels.forEach(s => s.onchange = previa); previa();
+        $('btnIniOk').onclick = () => { const ini = escolha(); modal({ title: 'Começar a valer em ' + EMPRESA.nome, text: 'O backup será baixado e os lançamentos até a data inicial serão apagados:<br>' + ps.map(l => `<b>${esc(l.nome)}</b>: ${dm(ini[l.id].data)}${ini[l.id].copia ? ' (provisório)' : ''}`).join('<br>') + '<br>Digite o nome da empresa para confirmar.', danger: true, fields: [{ k: 'n', label: 'Nome da empresa' }], okLabel: 'Baixar backup e limpar', ok: async v => {
+          if (v.n.trim().toLowerCase() !== EMPRESA.nome.toLowerCase()) return 'Nome não confere.';
+          const at = await backup(), p = OPS.planoInicio(at, ini); baixar(`backup_${slug}_${hoje}_antes-de-comecar.json`, new Blob([JSON.stringify(at, null, 1)], { type: 'application/json' }));
+          let w = writeBatch(db), n = 0; const passo = async f => { f(w); if (++n >= 400) { await w.commit(); w = writeBatch(db); n = 0; } }; const ref = (k, id) => doc(db, 'empresas', EMPRESA.id, k, id);
+          for (const i of p.iniciais) await passo(x => i.nova ? x.set(ref('contagens', i.id), { ...i.nova, fechadaPor: user.uid, fechadaPorNome: ficha.nome || '', fechadaEm: serverTimestamp(), autor: user.uid }) : x.update(ref('contagens', i.id), { inicial: true }));
+          for (const [k, l] of Object.entries(p.apagar)) for (const id of l) await passo(x => x.delete(ref(k, id)));
+          if (n) await w.commit(); await makeDB(EMPRESA.id).log({ acao: 'começar a valer', ref: EMPRESA.id, antes: null, depois: ini });
+          o.innerHTML = `<div class="okbox">Pronto. ${ps.map(l => esc(l.nome) + ' começa em ' + dm(ini[l.id].data)).join(' · ')}. Confira se o backup foi baixado e peça às lojas para recarregar o app.</div>`; toast('Base pronta para começar.'); } }); };
+      } catch (e) { o.innerHTML = `<div class="badbox">${esc(mensagemErro(e))}</div>`; } };
     $('btnMotivosFixos').onclick = async () => { const o = $('motivosFixosOut'); o.innerHTML = '<p class="sub"><span class="spin"></span> verificando…</p>'; try { const r = await garantirMotivosFixos(EMPRESA.id); o.innerHTML = `<div class="okbox">${r.criados ? r.criados + ' motivo(s) recriado(s).' : 'Todos os motivos fixos já existem.'}</div>`; } catch (e) { o.innerHTML = `<div class="badbox">${esc(mensagemErro(e))}</div>`; } };
     $('btnApagarBase').onclick = () => modal({ title: 'Apagar a base de ' + EMPRESA.nome, text: 'Digite o nome da empresa para confirmar. Isso não pode ser desfeito.', danger: true, fields: [{ k: 'n', label: 'Nome da empresa' }], okLabel: 'Apagar tudo', ok: async v => { if (v.n.trim().toLowerCase() !== EMPRESA.nome.toLowerCase()) return 'Nome não confere.'; await apagarBase(EMPRESA.id); toast('Base apagada. Importe a planilha de novo.'); renderEmpresa(); } });
     $('dropXls').onclick = () => $('xlsFile').click(); $('xlsFile').onchange = () => lerPlanilha($('xlsFile').files[0]);
